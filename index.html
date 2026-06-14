@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="bg">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>ChemTube</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🧪 ChemTube
+
+</div>
+
+<input
+id="search"
+placeholder="Търси видео..."
+oninput="searchVideos()">
+
+</header>
+
+<div class="container">
+
+<aside>
+
+<button onclick="showAll()">
+Всички
+</button>
+
+<button onclick="filterGrade(7)">
+7 клас
+</button>
+
+<button onclick="filterGrade(8)">
+8 клас
+</button>
+
+<button onclick="filterGrade(9)">
+9 клас
+</button>
+
+<button onclick="filterGrade(10)">
+10 клас
+</button>
+
+</aside>
+
+<main id="videoGrid">
+
+</main>
+
+</div>
+
+<script src="videos/data.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
